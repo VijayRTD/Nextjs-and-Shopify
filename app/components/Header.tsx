@@ -37,7 +37,7 @@ export default function Header() {
       <div className="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
 
         <Link href="/" className="text-2xl font-bold">
-          My Store
+          Vijay Store
         </Link>
 
         <nav className="hidden md:flex gap-8 font-medium">

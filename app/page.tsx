@@ -22,7 +22,7 @@ export default async function Home() {
           {products.map((product: any) => (
             <div
               key={product.id}
-              className="bg-white rounded-xl shadow-md p-5 flex flex-col"
+              className="bg-white rounded-xl productshadow p-5 flex flex-col"
             >
               {product.image && (
                 <img
