@@ -61,7 +61,7 @@ export default function AddToCartButton({ variantId }: { variantId: string }) {
     <button
       onClick={addToCart}
       disabled={loading}
-      className="bg-black text-white px-5 py-2 rounded-lg hover:opacity-90 transition"
+      className="bg-black text-white px-5 py-2 rounded-lg hover:opacity-90 transition hover:bg-white hover:text-black hover:border-black border"
     >
       {loading ? "Adding..." : "Add to Cart"}
     </button>

@@ -30,3 +30,9 @@ button{
 .productshadow{
   box-shadow: 0 5px 5px 0px #0000001a, 0 7px 20px 4px #0003;
 }
+.swiper.swiper-horizontal{
+  padding: 10px 10px 45px !important;
+}
+.productshadow1{
+  box-shadow: 0 2px 2px 0px #0000001a, 0 2px 6px 2px #0003;
+}

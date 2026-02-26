@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getProducts } from "@/lib/shopify";
 import AddToCartButton from "@/app/components/AddToCartButton";
 import EffectSlider from "@/app/components/EffectSlider";
+import ProductCarousel from "@/app/components/ProductCarousel";
 
 export default async function Home() {
   const products = await getProducts();
@@ -52,6 +53,7 @@ export default async function Home() {
           ))}
         </div>
       </div>
+      <ProductCarousel products={products} />
     </>
   );
 }
